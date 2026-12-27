@@ -2,9 +2,9 @@
 
 Greetings. I am the individual known as "unilock". Here you will find the fruits of my labor.
 
-\- I appreciate computers, but they do not reciprocate.
+\- I am very computer
 
-\- I also appreciate the Java programming language, despite my distaste for coffee.
+\- Java... (whimsically)
 
 \- I'm currently working on JUSTICE ᴄʀɪᴛɪᴄᴀʟ.
 
